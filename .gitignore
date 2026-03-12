@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.codex/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.db
+temp_img/*
+!temp_img/.gitkeep

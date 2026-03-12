@@ -1,0 +1,17 @@
+[Unit]
+Description=VK Autopost Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=autopost
+Group=autopost
+WorkingDirectory=/opt/vk-autopost
+ExecStart=/opt/vk-autopost/run.sh
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
